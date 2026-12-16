@@ -69,7 +69,7 @@ We provide a notebook [geoprog3d/notebooks/main.ipynb](geoprog3d/notebooks/main.
 
 ## 🌇 GeoEval3D Dataset
 
-The GeoEval3D annotations are available on Hugging Face: [huggingface.co/datasets/snskysk/GeoEval3D](https://huggingface.co/datasets/snskysk/GeoEval3D) (images are not included; see the dataset README).
+The GeoEval3D annotations are available on Hugging Face: [huggingface.co/datasets/snskysk/GeoEval3D](https://huggingface.co/datasets/snskysk/GeoEval3D) (images are not included). See [GeoEval3D.md](../GeoEval3D.md) for the preparation guide.
 
 ### 🔍 Annotation data
 

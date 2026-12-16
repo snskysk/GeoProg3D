@@ -85,7 +85,7 @@ The GeoEval3D annotations (queries, ground-truth answers and grounding masks) ar
 - New York scenes: the GoogleEarth dataset of [CityDreamer](https://github.com/hzxie/CityDreamer) (rendered with Google Earth Studio; imagery © Google Earth and its data providers)
 - Campus scene: [UrbanScene3D](https://vcc.tech/UrbanScene3D) (non-commercial use only)
 
-The dataset README lists the required image files and describes the annotation format.
+**📘 Step-by-step guide: [GeoEval3D.md](GeoEval3D.md)** (downloading the annotations, obtaining the images, COLMAP calibration, evaluation protocol, and the number of queries: 1034 instances / 987 unique texts / 952 in the paper).
 
 ### 🔍 Annotation data
 
