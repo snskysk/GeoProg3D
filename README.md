@@ -1,5 +1,12 @@
 # [ICCV 2025] 🌍 GeoProg3D: Compositional Visual Reasoning for City-Scale 3D Language Fields 
 
+[![Project Page](https://img.shields.io/badge/Project-Page-1f72b8.svg?style=plastic)](https://snskysk.github.io/GeoProg3D/)
+[![Paper](https://img.shields.io/badge/Paper-ICCV%202025-4b44ce.svg?style=plastic)](https://openaccess.thecvf.com/content/ICCV2025/html/Yasuki_GeoProg3D_Compositional_Visual_Reasoning_for_City-Scale_3D_Language_Fields_ICCV_2025_paper.html)
+[![arXiv](https://img.shields.io/badge/arXiv-2506.23352-b31b1b.svg?style=plastic)](https://arxiv.org/abs/2506.23352)
+[![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-GeoEval3D-ffcc4d.svg?style=plastic)](https://huggingface.co/datasets/snskysk/GeoEval3D)
+
+**🌐 Project page: https://snskysk.github.io/GeoProg3D/**
+
 <!-- <div align="center">
   <a href="">
     <img src="code/assets/logo.png" width="40%" align="center"/>
@@ -70,7 +77,15 @@ We provide a notebook [geoprog3d/notebooks/main.ipynb](geoprog3d/notebooks/main.
 
 ## 🌇 GeoEval3D Dataset
 
-Complete data will be available from an external link.
+The GeoEval3D annotations (queries, ground-truth answers and grounding masks) are available on Hugging Face:
+**[huggingface.co/datasets/snskysk/GeoEval3D](https://huggingface.co/datasets/snskysk/GeoEval3D)**
+
+**Images are not included**, because the source datasets do not allow redistribution. Please obtain them from the original sources:
+
+- New York scenes: the GoogleEarth dataset of [CityDreamer](https://github.com/hzxie/CityDreamer) (rendered with Google Earth Studio; imagery © Google Earth and its data providers)
+- Campus scene: [UrbanScene3D](https://vcc.tech/UrbanScene3D) (non-commercial use only)
+
+The dataset README lists the required image files and describes the annotation format.
 
 ### 🔍 Annotation data
 
@@ -106,7 +121,20 @@ Georeferencing results for each scene are provided under the `georeference` dire
 ## License
 
 - Codebase: [MIT](LICENSE)
-- GeoEval3D Dataset: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode)
+- GeoEval3D annotations: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/legalcode) (images are not included and remain subject to the terms of their original sources)
+
+## Citation
+
+```bibtex
+@inproceedings{yasuki2025geoprog3d,
+  title     = {GeoProg3D: Compositional Visual Reasoning for City-Scale 3D Language Fields},
+  author    = {Yasuki, Shunsuke and Miyanishi, Taiki and Inoue, Nakamasa and Kurita, Shuhei and Sakamoto, Koya and Azuma, Daichi and Taki, Masato and Matsuo, Yutaka},
+  booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  month     = {October},
+  year      = {2025},
+  pages     = {9737--9748}
+}
+```
 
 ## Acknowledgements
 
